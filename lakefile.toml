@@ -1,0 +1,16 @@
+name = "safe-pareto-program-games-lean"
+version = "0.1.0"
+keywords = ["math", "ai-safety", "ai-alignment", "cooperative-ai", "program-games", "pareto"]
+defaultTargets = ["SafeParetoProgramGames"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "SafeParetoProgramGames"

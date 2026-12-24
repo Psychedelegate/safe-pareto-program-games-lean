@@ -1,0 +1,127 @@
+'SafeParetoProgramGames.paretoGe_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoGe_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoGe_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoStrictAll_imp_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoStrictAll_imp_paretoImproves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoImproves_irrefl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoImproves_asymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoImproves_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoImproves_trans_ge_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoImproves_trans_ge_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isParetoEfficient_iff_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isParetoEfficientIn_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoEfficient_fixed_payoff_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.paretoEfficientIn_fixed_payoff_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.OtherProfile.cons_self' depends on axioms: [propext]
+'SafeParetoProgramGames.OtherProfile.cons_ne' depends on axioms: [propext]
+'SafeParetoProgramGames.Profile.others_cons' depends on axioms: [propext, Quot.sound]
+'SafeParetoProgramGames.OtherProfile.cons_others' depends on axioms: [propext, Quot.sound]
+'SafeParetoProgramGames.Belief.support_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.Belief.expect_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.Belief.expect_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.Belief.expect_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.Belief.expect_strict_mono_of_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.Belief.expect_pointMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isNashEq_imp_isSubjectiveEq_pointMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.isBestResponse_of_pointwise_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.pointwise_eq_of_bestResponse_and_pointwise_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.isSubjectiveEq_of_pointwise_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isSPI_imp_isWeakSPI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isWeakSPI_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isWeakSPI_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isSPI_comp_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isRenegFn_imp_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isWeakRenegFn_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isWeakRenegFn_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.weakRenegFn_preserves_payoff_of_paretoEfficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.agreeOnReneg_imp_allOthersReneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.renegTransform_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition1_weakSPI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition1_strictSPI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.counterpart_default_invariance_twoPlayer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.outcome_reneg_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.outcome_base_against_allReneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.reneg_pointwise_ge_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.liftToReneg_isReneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition2_support_payoff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition2_twoPlayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.isPMM_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.pmp_paretoGe_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.pmp_paretoGe_pmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.pmp_strict_improves_of_lt_pmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.mem_iInter_pmp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.mem_pmp_self_of_paretoGe_pmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.mem_iInter_pmp_self_of_paretoGe_pmm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.SelectionFn.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.SelectionFn.sel_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.SelectionFn.payoff_ge_of_forall_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.SelectionFn.no_strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.CSRSpace.agreeSet_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.CSRSpace.csrOutcome_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.translatedAgreeSet_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.appendixB_selection_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.csrTransform_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition4_weakSPI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.csrOutcome_paretoGe_pmm_of_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition4_pmm_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition4_strictSPI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.pmpExtension_csr_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.theorem3_repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_step_paretoGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_paretoGe_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_payoff_fixed_of_paretoEfficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.icsrOutcome_strict_step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition5_belief_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.twoOutcomeReneg_isRenegFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.audit_prop1_strict_spi_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.audit_def6_empty_rn_violates_strictness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.audit_footnote8_empty_no_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.audit_footnote8_unbounded_no_efficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.threeOutcome_u_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.threeOutcome_u_p0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.threeOutcome_u_p1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.threeOutcome_p0_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.threeOutcome_p1_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.threeOutcome_isPMM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.audit_theorem3_missing_corner_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.audit_prop4_default_pmp_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.audit_prop2_n3_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.linearOrder_selector_efficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.linearOrder_selector_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.utilitarian_strictly_pareto_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.exists_nontransitive_selectionFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.cornerFeasibility_iff_iInter_pmp_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.freeDisposal_implies_cornerFeasibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SafeParetoProgramGames.scheduling_paretoEfficient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.scheduling_isPMM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.scheduling_slot3_isRenegFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.example42_unconditional_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SafeParetoProgramGames.proposition5_concrete_bargaining_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
